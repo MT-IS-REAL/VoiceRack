@@ -2,13 +2,17 @@
 
 在 Windows 上给麦克风串效果器，用耳机试听，按快捷键换声，再把处理过的声音送进游戏、语音聊天或直播软件。
 
-想听听队友口中的“外星人来电”？戴上耳机，点 **仅监听**，在顶部切换 **清晰通话** 和 **外星人来电**。这一步只需要麦克风和耳机，内置效果可以独立运行。
+**[▶ 在 B 站观看《给麦克风做个效果器架，开黑一键切到「厕所开演唱会」｜VoiceRack 开源》](https://www.bilibili.com/video/BV1o6m1zbEPU/)**
 
-![VoiceRack 混音器界面，顶部选择音频设备与预设，左侧排列效果器，右侧调节参数](docs/mixer.png)
+点击下图，听同一句话切换预设后的效果，再看如何把 FL Studio 的混音器预设导入 VoiceRack。
+
+[![VoiceRack 混音器界面，点击前往 B 站观看效果对比和 FL Studio 预设导入演示](docs/mixer.png)](https://www.bilibili.com/video/BV1o6m1zbEPU/)
 
 [安装与试听](#安装与试听) · [接入游戏](#接入游戏) · [快捷预设](#快捷预设) · [导入 FL Studio](#导入-fl-studio) · [排查问题](docs/guide.md#遇到问题)
 
 ## 安装与试听
+
+想听听自己的“外星人来电”？戴上耳机，点 **仅监听**，在顶部切换 **清晰通话** 和 **外星人来电**。试听内置效果只需要麦克风和耳机。
 
 准备一台 **64 位 Windows** 电脑，安装 [Python 3.13 x64](https://www.python.org/downloads/windows/)，保留安装器中的 pip 和 Tcl/Tk。当前使用 Windows WASAPI，麦克风和输出设备需支持 **48 kHz、双通道**。声卡上只插一支麦克风也可以，在软件里选对应的左或右通道。
 
