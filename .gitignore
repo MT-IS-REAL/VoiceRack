@@ -1,0 +1,38 @@
+# Local environment and caches
+.venv/
+venv/
+lib/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.vscode/
+.idea/
+build/
+dist/
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+*.log
+
+# Device selections, hotkeys and personal plug-in data
+*.json
+*.json.tmp
+*.vrack
+!Presets/月球客服.vrack
+*.fst
+*.vst3
+*.vstpreset
+*.dll
+*.exe
+
+# Recorded audio, video and model files stay outside the repository
+*.wav
+*.mp3
+*.mp4
+*.flac
+*.safetensors
+*.pth
+*.onnx
+*.zip

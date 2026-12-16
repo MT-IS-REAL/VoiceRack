@@ -1,0 +1,75 @@
+{
+  "format": "VoiceRack.Chain",
+  "version": 1,
+  "slots": [
+    {
+      "key": "高通滤波",
+      "on": true,
+      "wet": 100,
+      "params": {
+        "cutoff_frequency_hz": 310.0
+      }
+    },
+    {
+      "key": "压缩器",
+      "on": true,
+      "wet": 100,
+      "params": {
+        "threshold_db": -20.0,
+        "ratio": 3.0,
+        "attack_ms": 5.0,
+        "release_ms": 150.0
+      }
+    },
+    {
+      "key": "环形调制",
+      "on": true,
+      "wet": 73,
+      "params": {
+        "rate_hz": 72,
+        "depth": 0.62
+      }
+    },
+    {
+      "key": "位深破坏",
+      "on": true,
+      "wet": 50,
+      "params": {
+        "bit_depth": 7.0
+      }
+    },
+    {
+      "key": "低通滤波",
+      "on": true,
+      "wet": 100,
+      "params": {
+        "cutoff_frequency_hz": 3400.0
+      }
+    },
+    {
+      "key": "延迟",
+      "on": true,
+      "wet": 100,
+      "params": {
+        "delay_seconds": 0.14000000059604645,
+        "feedback": 0.3199999928474426,
+        "mix": 0.2199999988079071
+      }
+    },
+    {
+      "key": "增益",
+      "on": true,
+      "wet": 100,
+      "params": {
+        "gain_db": 3.0
+      }
+    },
+    null,
+    null,
+    null
+  ],
+  "gains": [
+    0,
+    0
+  ]
+}
